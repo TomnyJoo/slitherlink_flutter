@@ -1,0 +1,64 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <!-- 立体背景 -->
+    <defs>
+        <linearGradient id="bg_gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3a5f8d"/>
+            <stop offset="100%" stop-color="#2c4a75"/>
+        </linearGradient>
+        <!-- 汉字色彩渐变定义 -->
+        <linearGradient id="text_gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ff7f50"/> <!-- 珊瑚色 -->
+            <stop offset="100%" stop-color="#1e90ff"/> <!-- 道奇蓝 -->
+        </linearGradient>
+    </defs>
+    <rect x="0" y="0" width="200" height="200" rx="15" ry="15" fill="url(#bg_gradient)" stroke="#1a2d47" stroke-width="3"/>
+
+    <!-- 点阵网格（5x5，略作调整以适应新尺寸） -->
+    <g fill="#f0f8ff">
+        <!-- 横向点阵 -->
+        <circle cx="40" cy="40" r="3"/>
+        <circle cx="80" cy="40" r="3"/>
+        <circle cx="120" cy="40" r="3"/>
+        <circle cx="160" cy="40" r="3"/>
+
+        <circle cx="40" cy="80" r="3"/>
+        <circle cx="80" cy="80" r="3"/>
+        <circle cx="120" cy="80" r="3"/>
+        <circle cx="160" cy="80" r="3"/>
+
+        <circle cx="40" cy="120" r="3"/>
+        <circle cx="80" cy="120" r="3"/>
+        <circle cx="120" cy="120" r="3"/>
+        <circle cx="160" cy="120" r="3"/>
+
+        <!-- 省略了底部两行，以适应200x200的尺寸 -->
+    </g>
+
+    <!-- 数字提示（略作调整以适应新尺寸和网格） -->
+    <g fill="#ffffff" font-family="Arial" font-weight="bold" font-size="12" text-anchor="middle">
+        <!-- 第一行 -->
+        <text x="60" y="55">3</text>
+        <text x="100" y="55">1</text>
+        <text x="140" y="55">0</text>
+
+        <!-- 第二行 -->
+        <text x="60" y="95">2</text>
+        <text x="100" y="95">2</text>
+
+        <!-- 省略了第三行，以适应200x200的尺寸和网格布局 -->
+    </g>
+
+    <!-- 连接线（略作调整以适应新尺寸和网格） -->
+    <g stroke="#ffdb57" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M40 80 L80 80 L80 120 L40 120 Z" fill="none"/>
+        <path d="M80 120 L120 120" fill="none"/>
+        <!-- 省略了其他连接线，以适应示例简洁性 -->
+    </g>
+
+    <!-- 修复并调整位置的游戏名称 -->
+    <text x="100" y="150" fill="url(#text_gradient)"
+        font-family="Noto Sans SC, Microsoft YaHei, SimHei, sans-serif"
+        font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="middle">
+        数回游戏
+    </text>
+</svg>
